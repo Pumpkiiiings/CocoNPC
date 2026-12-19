@@ -9,7 +9,6 @@ import com.pumpkings.coconpc.CocoNPC;
 import com.pumpkings.coconpc.core.config.Message;
 import com.pumpkings.coconpc.core.npc.NpcEntity;
 import com.pumpkings.coconpc.menu.NpcEditorMenu;
-import org.bukkit.Bukkit;
 import org.bukkit.entity.Player;
 
 import java.util.List;
@@ -36,7 +35,7 @@ public class NpcPacketInteractListener extends PacketListenerAbstract {
 
             WrapperPlayClientInteractEntity.InteractAction action = wrapper.getAction();
 
-            Bukkit.getScheduler().runTask(plugin, () -> {
+            player.getScheduler().run(plugin, task -> {
                 if (!player.isOnline()) return;
 
                 if (plugin.getSelectionManager().inModify(player)) {
@@ -68,7 +67,7 @@ public class NpcPacketInteractListener extends PacketListenerAbstract {
                         gui.open(player);
                     }
                 }
-            });
+            }, null);
         }
     }
 }
