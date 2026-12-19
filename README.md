@@ -131,7 +131,7 @@ Since we use Vanilla Display Entities, models must be based on standard **Player
 ### Requirements
 - **PaperMC Server:** `1.21` or newer.
 - **Java:** `21` or newer.
-- **PacketEvents 2.13.0+:** Required for packet rendering.
+- **PacketEvents 2.15.0+:** Required for packet rendering.
 
 ### Setup
 1. Download `CocoNPC-1.2.3.jar` and drop it into your `plugins` folder.

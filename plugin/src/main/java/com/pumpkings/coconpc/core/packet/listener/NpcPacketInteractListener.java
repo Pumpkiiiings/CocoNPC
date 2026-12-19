@@ -10,7 +10,6 @@ import com.pumpkings.coconpc.CocoNPC;
 import com.pumpkings.coconpc.core.config.Message;
 import com.pumpkings.coconpc.core.npc.NpcEntity;
 import com.pumpkings.coconpc.menu.NpcEditorMenu;
-import org.bukkit.Bukkit;
 import org.bukkit.entity.Player;
 
 import java.util.List;
@@ -51,8 +50,8 @@ public class NpcPacketInteractListener extends PacketListenerAbstract {
             if (previous != null && (now - previous) < INTERACT_DEBOUNCE_MS) return;
         }
 
-        Bukkit.getScheduler().runTask(plugin, () -> {
-            if (!player.isOnline()) return;
+            player.getScheduler().run(plugin, task -> {
+                if (!player.isOnline()) return;
 
             if (plugin.getSelectionManager().inModify(player)) {
                 if (action == WrapperPlayClientInteractEntity.InteractAction.ATTACK && player.isSneaking()) {

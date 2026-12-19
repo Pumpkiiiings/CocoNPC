@@ -18,7 +18,7 @@ repositories {
 dependencies {
     compileOnly("io.papermc.paper:paper-api:1.21-R0.1-SNAPSHOT")
     compileOnly("me.clip:placeholderapi:2.11.5")
-    compileOnly("com.github.retrooper.packetevents:packetevents-spigot:2.13.0")
+    compileOnly("com.github.retrooper.packetevents:packetevents-spigot:2.15.0")
 
     implementation("org.jsoup:jsoup:1.17.2")
     implementation("org.mineskin:java-client:3.2.1-SNAPSHOT")
